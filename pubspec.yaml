@@ -1,0 +1,12 @@
+name: bw_motos_servicos
+
+description: App BW Motos
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.1.10
+  pdf: ^3.10.4
